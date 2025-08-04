@@ -19,8 +19,7 @@ User Api is using ASP.NET Core Web API (.net8). This service will allow basic op
 Open your terminal or command prompt, go to the desired directory, and use the following command to clone the .NET Core Web API project:
 
 ```
-git clone http://gitlab.example.com/kitchenly/api-services/inventory-service.git
-cd user-service
+git clone https://github.com/VishnuR3252/User.git
 ```
 
 ### Running the Application using Docker
